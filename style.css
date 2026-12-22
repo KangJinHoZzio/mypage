@@ -1,1 +1,10 @@
-케스케이딩 스타일 시트 정의
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+  background-color: #f5f7fa;
+}
+
+h1 {
+  color: #2563eb;
+}
