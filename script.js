@@ -1,1 +1,3 @@
-동작 기능을 정의 합니다.
+document.getElementById("helloBtn").addEventListener("click", () => {
+  alert("웹사이트가 정상적으로 작동합니다!");
+});
