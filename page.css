@@ -1,0 +1,63 @@
+/* 글꼴: 나들목체(SIL OFL 1.1, fonts/OFL.txt) */
+@font-face { font-family: "Nadeulmok Sans"; font-weight: 500; font-display: swap; src: url("fonts/NadeulmokSans-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Nadeulmok Sans"; font-weight: 800; font-display: swap; src: url("fonts/NadeulmokSans-ExtraBold.woff2") format("woff2"); }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #1A283C; font: 500 17px/1.7 "Nadeulmok Sans", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { width: min(1240px, 100% - 48px); margin-inline: auto; }
+a { color: inherit; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* 띠마다 그 프로젝트의 색 */
+.c-nadeulmok { --bg: #FFB31A; --ink: #1A283C; }
+.c-stock     { --bg: #14292E; --ink: #F1F5F3; }
+.c-emodern   { --bg: #F45B50; --ink: #1B0E09; }
+.c-klaw      { --bg: #0F3D2E; --ink: #FFFFFF; }
+.c-video     { --bg: #FFFFFF; --ink: #1B1A19; }
+
+.intro { color: #fff; padding: clamp(56px, 9vw, 120px) 0 clamp(40px, 6vw, 80px); }
+.intro .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: end; }
+h1 { margin: 0; font-size: clamp(52px, 10.5vw, 148px); font-weight: 800; line-height: 1.04; letter-spacing: -.045em; }
+.intro-side p { margin: 0 0 20px; font-size: 19px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav a { border: 1px solid rgba(255,255,255,.35); display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--bg); color: var(--ink); text-decoration: none; font-weight: 800; }
+nav a:hover { text-decoration: underline; }
+nav a:focus-visible { outline-color: #fff; }
+
+.work { background: var(--bg); color: var(--ink); overflow: hidden; }
+.work .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; }
+.text { padding: 88px 0; align-self: center; }
+h2 { margin: 0 0 12px; font-size: clamp(40px, 5vw, 68px); font-weight: 800; line-height: 1.1; letter-spacing: -.04em; }
+.text p { margin: 0 0 16px; max-width: 34em; }
+.text .lead { font-size: 22px; font-weight: 800; line-height: 1.45; }
+.text .note { font-size: 15px; line-height: 1.6; padding-left: 14px; border-left: 3px solid currentColor; }
+.text .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin: 28px 0 0; }
+.links a { display: inline-flex; align-items: center; min-height: 48px; }
+.links .go { padding: 0 22px; background: var(--ink); color: var(--bg); font-weight: 800; text-decoration: none; }
+.links .go:hover { text-decoration: underline; }
+.links .go:focus-visible { outline-color: var(--ink); }
+
+/* 화면 그림은 오른쪽과 아래로 잘려 나간다 */
+.shot { position: relative; min-height: 460px; margin-top: 72px; }
+.shot img { position: absolute; top: 0; left: 0; width: 860px; max-width: none; height: auto; }
+.c-video .shot img { outline: 1px solid #1B1A19; }
+.c-stock .shot img { outline: 1px solid #47666D; }
+.posters { display: flex; gap: 14px; align-items: flex-start; margin: 72px 0 0; min-height: 460px; }
+.posters img { width: 236px; height: auto; flex: none; }
+.posters img:nth-child(even) { margin-top: 56px; }
+
+footer { background: #1A283C; color: #fff; padding: 40px 0; }
+footer a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 860px) {
+  .intro .wrap, .work .wrap { grid-template-columns: minmax(0, 1fr); }
+  .work .wrap { gap: 0; }
+  .text { padding: 56px 0 0; }
+  .text .lead { font-size: 20px; }
+  .shot, .posters { margin-top: 36px; min-height: 0; height: 270px; }
+  .shot img { width: 560px; }
+  .posters img { width: 140px; }
+  .posters img:nth-child(even) { margin-top: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

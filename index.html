@@ -3,12 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>나의 웹사이트</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <title>강진호가 만든 것들</title>
+  <meta name="description" content="나들목, stock-lab, emodern, klaw-blog, video-course를 한곳에 모은 소개 페이지입니다.">
+  <meta name="theme-color" content="#1A283C">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/NadeulmokSans-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="page.css?v=1">
 </head>
 <body>
-  <h1>안녕하세요!</h1>
-  <button id="helloBtn">클릭하세요</button>
+  <header class="intro">
+    <div class="wrap">
+      <h1>강진호가<br>만든 것들</h1>
+      <div class="intro-side">
+        <p>웹 서비스 데모와 데이터 화면, 글쓰기 도구, 영상 교안까지 다섯 가지를 모았습니다.</p>
+        <nav aria-label="프로젝트 바로가기">
+          <a class="c-nadeulmok" href="#nadeulmok">나들목</a>
+          <a class="c-stock" href="#stock-lab">stock-lab</a>
+          <a class="c-emodern" href="#emodern">emodern</a>
+          <a class="c-klaw" href="#klaw-blog">klaw-blog</a>
+          <a class="c-video" href="#video-course">video-course</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="work c-nadeulmok" id="nadeulmok">
+      <div class="wrap">
+        <div class="text">
+          <h2>나들목</h2>
+          <p class="lead">좋아하는 작가의 작업실로 들어가는 팬 구독 서비스</p>
+          <p>작가의 공간을 무료로 팔로우하고, 구독하면 작업실 방문과 한정 판매로 이어지는 흐름을 화면으로 만들었습니다. 네 명이 함께한 팀 프로젝트입니다.</p>
+          <p class="note">작가, 가격, 수치는 모두 시연용 예시이고 결제는 일어나지 않습니다.</p>
+          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/nadeulmok/site/index.html">나들목 열기</a><a href="https://github.com/KangJinHoZzio/nadeulmok">GitHub 저장소</a></p>
+        </div>
+        <div class="shot"><img src="images/nadeulmok.webp" width="1440" height="900" alt="나들목 홈 화면. 작업실 둘러보기 버튼과 그림 분야 목록이 보인다."></div>
+      </div>
+    </section>
+
+    <section class="work c-stock" id="stock-lab">
+      <div class="wrap">
+        <div class="text">
+          <h2>stock-lab</h2>
+          <p class="lead">국내 여섯 종목을 한 화면에서 보는 시세판</p>
+          <p>삼성전자, SK하이닉스, NAVER, KT&amp;G, SK스퀘어, SK텔레콤의 봉차트와 5거래일 비교를 보여줍니다. 시황 영상도 함께 볼 수 있습니다.</p>
+          <p class="note">공개 화면은 2026년 12월 17일~23일 시세를 저장한 데모이며 실시간이 아닙니다. 투자 조언이 아닙니다.</p>
+          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/stock-lab/">stock-lab 열기</a><a href="https://github.com/KangJinHoZzio/stock-lab">GitHub 저장소</a></p>
+        </div>
+        <div class="shot"><img src="images/stock-lab.webp" width="1440" height="900" loading="lazy" alt="stock-lab 화면. 왼쪽에 여섯 종목, 오른쪽에 삼성전자 5분봉 차트가 보인다."></div>
+      </div>
+    </section>
+
+    <section class="work c-emodern" id="emodern">
+      <div class="wrap">
+        <div class="text">
+          <h2>emodern</h2>
+          <p class="lead">영화의 흥행 흐름을 읽는 데이터 데모</p>
+          <p>박스오피스 순위에 스크린당 관객수와 2주차 관객 유지율을 더해, 영화가 얼마나 오래 관객을 모으는지 보여줍니다. KOBIS와 TMDB를 연동해 만든 비상업 프로젝트입니다.</p>
+          <p class="note">옆의 포스터는 샘플 모드에 쓰는 가상 영화입니다.</p>
+          <p class="links"><!-- emodern-site --><a class="go" href="https://github.com/KangJinHoZzio/emodern">GitHub 저장소</a></p>
+        </div>
+        <div class="posters" role="img" aria-label="emodern 샘플 모드에 쓰는 가상 영화 포스터 다섯 장">
+          <img src="images/emodern/SAMPLE01.svg" alt="" width="400" height="600" loading="lazy">
+          <img src="images/emodern/SAMPLE02.svg" alt="" width="400" height="600" loading="lazy">
+          <img src="images/emodern/SAMPLE03.svg" alt="" width="400" height="600" loading="lazy">
+          <img src="images/emodern/SAMPLE04.svg" alt="" width="400" height="600" loading="lazy">
+          <img src="images/emodern/SAMPLE06.svg" alt="" width="400" height="600" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="work c-klaw" id="klaw-blog">
+      <div class="wrap">
+        <div class="text">
+          <h2>klaw-blog</h2>
+          <p class="lead">AI와 금융 글감을 골라 초안을 시작하는 도구</p>
+          <p>공개 블로그 글 10편의 주제를 분야별로 훑어보고, 도입부와 본문 초안을 내 문장으로 고칠 수 있습니다. 게시 전에 확인할 사실도 하나씩 짚어 줍니다.</p>
+          <p class="note">글감은 2026년 12월 23일 기준입니다. 법령 검토 기능은 공개 사이트에서 작동하지 않습니다.</p>
+          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/klaw-blog/">klaw-blog 열기</a><a href="https://github.com/KangJinHoZzio/klaw-blog">GitHub 저장소</a></p>
+        </div>
+        <div class="shot"><img src="images/klaw-blog.webp" width="1280" height="800" loading="lazy" alt="klaw-blog 소개 영상의 한 장면. AI는 은행 일을 어디까지 할 수 있을까라고 묻는다."></div>
+      </div>
+    </section>
+
+    <section class="work c-video" id="video-course">
+      <div class="wrap">
+        <div class="text">
+          <h2>video-course</h2>
+          <p class="lead">스마트폰 한 대로 시작하는 유튜브·쇼츠 영상제작 12강</p>
+          <p>기획과 촬영부터 프리미어 프로 편집, 애프터 이펙트 모션까지, 입문자가 롱폼 1편과 쇼츠 3편을 완성하는 교안입니다.</p>
+          <p class="note">정책과 메뉴 이름은 2026년 11월 기준입니다. 그림과 예시 영상은 대부분 AI로 만들었습니다.</p>
+          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/video-course/">교안 열기</a><a href="https://github.com/KangJinHoZzio/video-course">GitHub 저장소</a></p>
+        </div>
+        <div class="shot"><img src="images/video-course.webp" width="1440" height="900" loading="lazy" alt="영상제작 12강 교안의 목차 화면."></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><a href="https://github.com/KangJinHoZzio">GitHub에서 더 보기</a></div></footer>
 </body>
 </html>
