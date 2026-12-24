@@ -1,6 +1,6 @@
 # mypage
 
-강진호의 홈페이지 입니다. 지금까지 만든 프로젝트 다섯 개를 소개합니다.
+강진호의 홈페이지 입니다. 지금까지 만든 프로젝트 여섯 개를 소개합니다.
 
 ## 접속 주소
 
@@ -17,6 +17,7 @@ https://kangjinhozzio.github.io/mypage/
 | [emodern](https://kangjinhozzio.github.io/emodern/) | KOBIS와 TMDB를 연동한 비상업 영화 데이터 데모 | [emodern](https://github.com/KangJinHoZzio/emodern) |
 | [klaw-blog](https://kangjinhozzio.github.io/klaw-blog/) | AI·금융 글감으로 초안을 시작하는 도구 | [klaw-blog](https://github.com/KangJinHoZzio/klaw-blog) |
 | [video-course](https://kangjinhozzio.github.io/video-course/) | 유튜브·쇼츠 영상제작 12강 교안 | [video-course](https://github.com/KangJinHoZzio/video-course) |
+| [k-skills-test](https://kangjinhozzio.github.io/k-skills-test/) | 나들목 팝업스토어 소개와 가로수길 후보지 비교 | [k-skills-test](https://github.com/KangJinHoZzio/k-skills-test) |
 
 ## 파일
 
