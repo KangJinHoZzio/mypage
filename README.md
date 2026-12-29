@@ -1,6 +1,6 @@
 # mypage
 
-강진호의 홈페이지 입니다. 지금까지 만든 프로젝트 여섯 개를 소개합니다.
+강진호의 홈페이지 입니다. 지금까지 만든 프로젝트 열 개를 소개합니다.
 
 ## 접속 주소
 
@@ -18,6 +18,10 @@ https://kangjinhozzio.github.io/mypage/
 | [klaw-blog](https://kangjinhozzio.github.io/klaw-blog/) | AI·금융 글감으로 초안을 시작하는 도구 | [klaw-blog](https://github.com/KangJinHoZzio/klaw-blog) |
 | [video-course](https://kangjinhozzio.github.io/video-course/) | 유튜브·쇼츠 영상제작 12강 교안 | [video-course](https://github.com/KangJinHoZzio/video-course) |
 | [k-skills-test](https://kangjinhozzio.github.io/k-skills-test/) | 나들목 팝업스토어 소개와 가로수길 후보지 비교 | [k-skills-test](https://github.com/KangJinHoZzio/k-skills-test) |
+| [my-web](https://kangjinhozzio.github.io/my-web/) | 영상과 지도 작업을 정리한 페이지 | [my-web](https://github.com/KangJinHoZzio/my-web) |
+| [tour-map](https://kangjinhozzio.github.io/my-web/#flight) | 비행 기록을 따라가는 리모션 영상 | [tour-map](https://github.com/KangJinHoZzio/tour-map) |
+| [product-promotion](https://kangjinhozzio.github.io/my-web/#hello) | 가상 이어폰 Hello Clear 광고 | [product-promotion](https://github.com/KangJinHoZzio/product-promotion) |
+| [3d-map](https://kangjinhozzio.github.io/3d-map/) | 브라우저에서 둘러보는 서울 3D 지도 | [3d-map](https://github.com/KangJinHoZzio/3d-map) |
 
 ## 파일
 
