@@ -4,156 +4,131 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>강진호가 만든 것들</title>
-  <meta name="description" content="나들목, stock-lab, emodern, klaw-blog, video-course, k-skills-test, tour-map, product-promotion, 3d-map을 한곳에 모은 소개 페이지입니다.">
-  <meta name="theme-color" content="#F5F7F7">
+  <meta name="description" content="비행 영상, 서울 3D 지도, 팬 구독 서비스를 비롯해 강진호가 만든 아홉 가지 작업을 모은 소개 페이지입니다.">
+  <meta name="theme-color" content="#18243A">
   <link rel="icon" href="data:,">
-  <link rel="preload" href="fonts/NadeulmokSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="page.css?v=7">
+  <link rel="stylesheet" href="page.css?v=20">
 </head>
 <body>
-  <header class="intro">
-    <div class="wrap">
-      <h1>강진호가 만든 것들</h1>
-      <div class="intro-side">
-        <p>웹 서비스 데모와 데이터 화면, 글쓰기 도구, 영상 교안, 코드로 만든 영상과 지도까지 아홉 가지를 모았습니다.</p>
-        <nav aria-label="프로젝트 바로가기">
-          <a class="c-nadeulmok" href="#nadeulmok">나들목</a>
-          <a class="c-stock" href="#stock-lab">stock-lab</a>
-          <a class="c-emodern" href="#emodern">emodern</a>
-          <a class="c-klaw" href="#klaw-blog">klaw-blog</a>
-          <a class="c-video" href="#video-course">video-course</a>
-          <a class="c-kskills" href="#k-skills-test">k-skills-test</a>
-          <a class="c-tour" href="#tour-map">tour-map</a>
-          <a class="c-promo" href="#product-promotion">product-promotion</a>
-          <a class="c-map" href="#3d-map">3d-map</a>
-        </nav>
-      </div>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="#top">강진호</a>
+      <nav aria-label="주 메뉴"><a aria-current="page" href="#top">작업</a><a href="#works">전체 목록</a><a href="https://github.com/KangJinHoZzio">GitHub</a></nav>
     </div>
   </header>
 
-  <main>
-    <section class="work c-nadeulmok" id="nadeulmok">
-      <div class="wrap">
-        <div class="text">
-          <h2>나들목</h2>
-          <p class="lead">좋아하는 작가의 작업실로 들어가는 팬 구독 서비스</p>
-          <p>작가의 공간을 무료로 팔로우하고, 구독하면 작업실 방문과 한정 판매로 이어지는 흐름을 화면으로 만들었습니다. 네 명이 함께한 팀 프로젝트입니다.</p>
-          <p class="note">작가, 가격, 수치는 모두 시연용 예시이고 결제는 일어나지 않습니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/nadeulmok/site/index.html">나들목 열기</a><a href="https://github.com/KangJinHoZzio/nadeulmok">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/nadeulmok.webp" width="1440" height="900" alt="나들목 홈 화면. 작업실 둘러보기 버튼과 그림 분야 목록이 보인다."></div>
+  <main class="shell" id="top">
+    <div class="intro">
+      <h1>강진호가 만든 것들</h1>
+      <p>기록과 자료를 영상과 지도, 쓸 수 있는 화면으로 만듭니다. 아홉 가지 작업을 모았습니다.</p>
+    </div>
+
+    <section class="cover-flow" aria-label="작업 포스터">
+      <!-- 포스터 순서는 직접 정함: 첫 번째가 가운데, 두 번째와 마지막이 양옆. 새 작업은 중간에 넣을 것. 날짜순은 아래 표에만 적용 -->
+      <ul class="cover-stage">
+          <li class="cover" data-title="서울과 런던을 오간 비행" data-repo="tour-map" data-lead="비행 기록을 카메라와 비행기의 움직임으로 옮긴 영상 두 편" aria-hidden="false" style="--offset:0;--side:0;z-index:9"><a href="https://kangjinhozzio.github.io/tour-map/" aria-label="서울과 런던을 오간 비행 소개 페이지" draggable="false"><span class="poster p-tour"><strong>서울과 런던을<br>오간 비행</strong><img class="tall" src="images/tour-map/flight-4.webp" alt="" width="720" height="1280" draggable="false"></span></a></li>
+          <li class="cover" data-title="서울 3D 지도" data-repo="3d-map" data-lead="공공 건물 자료로 세운 서울과 세빛섬까지 가는 따릉이 경로" aria-hidden="true" style="--offset:1;--side:1;z-index:8"><a href="https://kangjinhozzio.github.io/3d-map/about.html" aria-label="서울 3D 지도 소개 페이지" draggable="false" tabindex="-1"><span class="poster p-map"><strong>서울<br>3D 지도</strong><img class="whole" src="images/3d-map.webp" alt="" width="1280" height="720" draggable="false"></span></a></li>
+          <li class="cover" data-title="Hello Clear 광고" data-repo="product-promotion" data-lead="투명한 이어폰을 3D로 만든 광고 두 편" aria-hidden="true" style="--offset:2;--side:1;z-index:7"><a href="https://kangjinhozzio.github.io/product-promotion/" aria-label="Hello Clear 광고 소개 페이지" draggable="false" tabindex="-1"><span class="poster p-promo"><strong>Hello Clear<br>광고</strong><img class="whole" src="images/product-promotion.webp" alt="" width="1280" height="720" draggable="false"></span></a></li>
+          <li class="cover" data-title="영화의 흥행 흐름" data-repo="emodern" data-lead="영화가 얼마나 오래 관객을 모으는지 읽는 화면" data-far aria-hidden="true" style="--offset:3;--side:1;z-index:6"><a href="https://kangjinhozzio.github.io/emodern/" aria-label="영화의 흥행 흐름 사이트 열기" draggable="false" tabindex="-1"><span class="poster p-emodern"><strong>영화의<br>흥행 흐름</strong><img class="e1" src="images/emodern/SAMPLE01.svg" alt="" width="400" height="600" draggable="false"><img class="e2" src="images/emodern/SAMPLE02.svg" alt="" width="400" height="600" draggable="false"></span></a></li>
+          <li class="cover" data-title="여섯 종목 시세판" data-repo="stock-lab" data-lead="국내 여섯 종목을 한 화면에서 보는 시세판" data-far aria-hidden="true" style="--offset:4;--side:1;z-index:5"><a href="https://kangjinhozzio.github.io/stock-lab/" aria-label="여섯 종목 시세판 사이트 열기" draggable="false" tabindex="-1"><span class="poster p-stock"><strong>여섯 종목<br>시세판</strong><i></i></span></a></li>
+          <li class="cover" data-title="영상제작 12강" data-repo="video-course" data-lead="스마트폰 한 대로 시작하는 유튜브·쇼츠 영상제작 12강" data-far aria-hidden="true" style="--offset:-4;--side:-1;z-index:5"><a href="https://kangjinhozzio.github.io/video-course/" aria-label="영상제작 12강 교안 열기" draggable="false" tabindex="-1"><span class="poster p-video"><strong>영상제작<br>12강</strong><i></i></span></a></li>
+          <li class="cover" data-title="AI·금융 글감 데스크" data-repo="klaw-blog" data-lead="AI와 금융 글감을 골라 초안을 시작하는 도구" data-far aria-hidden="true" style="--offset:-3;--side:-1;z-index:6"><a href="https://kangjinhozzio.github.io/klaw-blog/" aria-label="AI·금융 글감 데스크 사이트 열기" draggable="false" tabindex="-1"><span class="poster p-klaw"><strong>AI·금융<br>글감 데스크</strong><i></i></span></a></li>
+          <li class="cover" data-title="나들목 팝업스토어" data-repo="k-skills-test" data-lead="나들목 팝업스토어 소개와 가로수길 후보지 비교" aria-hidden="true" style="--offset:-2;--side:-1;z-index:7"><a href="https://kangjinhozzio.github.io/k-skills-test/" aria-label="나들목 팝업스토어 사이트 열기" draggable="false" tabindex="-1"><span class="poster p-kskills"><strong>나들목<br>팝업스토어</strong><i></i></span></a></li>
+          <li class="cover" data-title="나들목 팬 구독 서비스" data-repo="nadeulmok" data-lead="좋아하는 작가를 팔로우하고 작업실까지 찾아가는 팬 구독 서비스" aria-hidden="true" style="--offset:-1;--side:-1;z-index:8"><a href="https://kangjinhozzio.github.io/nadeulmok/site/index.html" aria-label="나들목 팬 구독 서비스 사이트 열기" draggable="false" tabindex="-1"><span class="poster p-nadeul"><strong>나들목<br>팬 구독 서비스</strong><i></i></span></a></li>
+      </ul>
+      <div class="cover-controls">
+        <button type="button" id="prev" aria-label="이전 작업"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p id="now"><b>서울과 런던을 오간 비행</b> <em>tour-map</em><span>비행 기록을 카메라와 비행기의 움직임으로 옮긴 영상 두 편</span></p>
+        <button type="button" id="next" aria-label="다음 작업"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" id="play" aria-label="자동 넘김 멈추기"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </section>
 
-    <section class="work c-stock" id="stock-lab">
-      <div class="wrap">
-        <div class="text">
-          <h2>stock-lab</h2>
-          <p class="lead">국내 여섯 종목을 한 화면에서 보는 시세판</p>
-          <p>삼성전자, SK하이닉스, NAVER, KT&amp;G, SK스퀘어, SK텔레콤의 봉차트와 5거래일 비교를 보여줍니다. 시황 영상도 함께 볼 수 있습니다.</p>
-          <p class="note">공개 화면은 2026년 12월 17일~23일 시세를 저장한 데모이며 실시간이 아닙니다. 투자 조언이 아닙니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/stock-lab/">stock-lab 열기</a><a href="https://github.com/KangJinHoZzio/stock-lab">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/stock-lab.webp" width="1440" height="900" loading="lazy" alt="stock-lab 화면. 왼쪽에 여섯 종목, 오른쪽에 삼성전자 5분봉 차트가 보인다."></div>
-      </div>
-    </section>
-
-    <section class="work c-emodern" id="emodern">
-      <div class="wrap">
-        <div class="text">
-          <h2>emodern</h2>
-          <p class="lead">영화의 흥행 흐름을 읽는 데이터 데모</p>
-          <p>박스오피스 순위에 스크린당 관객수와 2주차 관객 유지율을 더해, 영화가 얼마나 오래 관객을 모으는지 보여줍니다. KOBIS와 TMDB를 연동해 만든 비상업 프로젝트입니다.</p>
-          <p class="note">공개 사이트의 영화와 수치는 모두 가상 데이터입니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/emodern/">emodern 열기</a><a href="https://github.com/KangJinHoZzio/emodern">GitHub 저장소</a></p>
-        </div>
-        <div class="posters" role="img" aria-label="emodern 샘플 모드에 쓰는 가상 영화 포스터">
-          <img src="images/emodern/SAMPLE01.svg" alt="" width="400" height="600" loading="lazy">
-          <img src="images/emodern/SAMPLE02.svg" alt="" width="400" height="600" loading="lazy">
-          <img src="images/emodern/SAMPLE03.svg" alt="" width="400" height="600" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="work c-klaw" id="klaw-blog">
-      <div class="wrap">
-        <div class="text">
-          <h2>klaw-blog</h2>
-          <p class="lead">AI와 금융 글감을 골라 초안을 시작하는 도구</p>
-          <p>공개 블로그 글 10편의 주제를 분야별로 훑어보고, 도입부와 본문 초안을 내 문장으로 고칠 수 있습니다. 게시 전에 확인할 사실도 하나씩 짚어 줍니다.</p>
-          <p class="note">글감은 2026년 12월 23일 기준입니다. 법령 검토 기능은 공개 사이트에서 작동하지 않습니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/klaw-blog/">klaw-blog 열기</a><a href="https://github.com/KangJinHoZzio/klaw-blog">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/klaw-blog.webp" width="1280" height="800" loading="lazy" alt="klaw-blog 소개 영상의 한 장면. AI는 은행 일을 어디까지 할 수 있을까라고 묻는다."></div>
-      </div>
-    </section>
-
-    <section class="work c-video" id="video-course">
-      <div class="wrap">
-        <div class="text">
-          <h2>video-course</h2>
-          <p class="lead">스마트폰 한 대로 시작하는 유튜브·쇼츠 영상제작 12강</p>
-          <p>기획과 촬영부터 프리미어 프로 편집, 애프터 이펙트 모션까지, 입문자가 롱폼 1편과 쇼츠 3편을 완성하는 교안입니다.</p>
-          <p class="note">정책과 메뉴 이름은 2026년 11월 기준입니다. 그림과 예시 영상은 대부분 AI로 만들었습니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/video-course/">교안 열기</a><a href="https://github.com/KangJinHoZzio/video-course">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/video-course.webp" width="1440" height="900" loading="lazy" alt="영상제작 12강 교안의 목차 화면."></div>
-      </div>
-    </section>
-    <section class="work c-kskills" id="k-skills-test">
-      <div class="wrap">
-        <div class="text">
-          <h2>k-skills-test</h2>
-          <p class="lead">나들목 팝업스토어 소개와 가로수길 후보지 비교</p>
-          <p>화가 커뮤니티 팝업스토어를 소개하는 페이지입니다. 후보지 다섯 곳의 지하철역 거리와 주변 유동인구, 갤러리 수를 지도와 차트로 비교한 자료도 있습니다.</p>
-          <p class="note">일정과 장소는 확정 전입니다. 비교 자료는 2026년 12월 21일 기준이며 임대료와 건축물대장은 확인하지 못해 비어 있습니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/k-skills-test/">k-skills-test 열기</a><a href="https://github.com/KangJinHoZzio/k-skills-test">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/k-skills-test.webp?v=2" width="1280" height="800" loading="lazy" alt="나들목 팝업스토어 소개 페이지의 첫 화면."></div>
-      </div>
-    </section>
-    <section class="work c-tour" id="tour-map">
-      <div class="wrap">
-        <div class="text">
-          <h2>tour-map</h2>
-          <p class="lead">서울과 런던을 오간 비행을 따라가는 영상 두 편</p>
-          <p>공개된 비행 기록의 위치, 고도, 속도를 카메라와 비행기의 움직임으로 옮겼습니다. 시각에 맞춰 밤과 새벽, 한낮, 노을이 바뀝니다.</p>
-          <p class="note">개인이 만든 비상업 영상이며 대한항공과 관련이 없습니다. 기장 목소리는 AI 음성입니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/tour-map/">소개 페이지</a><a href="https://github.com/KangJinHoZzio/tour-map">GitHub 저장소</a></p>
-        </div>
-        <div class="posters" role="img" aria-label="비행 영상의 세 장면. 런던의 밤 이륙, 오스트리아 상공, 노을 속 선회.">
-          <img src="images/tour-map/flight-1.webp" alt="" width="720" height="1280" loading="lazy">
-          <img src="images/tour-map/flight-3.webp" alt="" width="720" height="1280" loading="lazy">
-          <img src="images/tour-map/flight-4.webp" alt="" width="720" height="1280" loading="lazy">
-        </div>
-      </div>
-    </section>
-    <section class="work c-promo" id="product-promotion">
-      <div class="wrap">
-        <div class="text">
-          <h2>product-promotion</h2>
-          <p class="lead">가상 이어폰 Hello Clear의 광고 두 편</p>
-          <p>투명한 이어폰을 블렌더로 만들고 리모션으로 움직였습니다. 30초 광고는 소음이 멈추는 순간을, 45초 쇼케이스는 제품의 특징을 보여 줍니다.</p>
-          <p class="note">Hello Clear는 연습용 가상 제품이며 판매하지 않습니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/product-promotion/">소개 페이지</a><a href="https://github.com/KangJinHoZzio/product-promotion">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/product-promotion.webp" width="1280" height="720" loading="lazy" alt="Hello Clear 광고의 마지막 장면. Hello 로고와 투명한 충전 케이스가 보인다."></div>
-      </div>
-    </section>
-    <section class="work c-map" id="3d-map">
-      <div class="wrap">
-        <div class="text">
-          <h2>3d-map</h2>
-          <p class="lead">건물 사이를 둘러보고 따릉이로 달려 보는 서울 3D 지도</p>
-          <p>공공 건물 자료로 서울의 건물을 입체로 세우고 땅의 높낮이와 도로, 강을 더했습니다. 서울고사거리에서 세빛섬까지 따릉이 경로도 달려 볼 수 있습니다.</p>
-          <p class="note">건물 색과 창문은 어림한 모습이며 길 안내용이 아닙니다. 지도를 처음 열 때 약 10MB를 내려받습니다.</p>
-          <p class="links"><a class="go" href="https://kangjinhozzio.github.io/3d-map/about.html">소개 페이지</a><a href="https://github.com/KangJinHoZzio/3d-map">GitHub 저장소</a></p>
-        </div>
-        <div class="shot"><img src="images/3d-map.webp" width="1280" height="720" loading="lazy" alt="서울 3D 지도 화면. 여러 높이의 건물과 도로, 한강이 입체로 보인다."></div>
-      </div>
+    <section class="panel" id="works">
+      <h2>전체 목록</h2>
+      <p>2026년에 저장소를 만든 날짜순입니다.</p>
+      <table>
+        <thead><tr><th scope="col">만든 날</th><th scope="col">포스터</th><th scope="col">작업</th><th scope="col">종류</th><th scope="col">열기</th><th scope="col">코드</th></tr></thead>
+        <tbody>
+          <tr id="tour-map">
+            <td class="day">12월 29일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-tour"><strong>서울과 런던을<br>오간 비행</strong><img class="tall" src="images/tour-map/flight-4.webp" alt="" width="720" height="1280" loading="lazy"></span></td>
+            <th scope="row"><b>서울과 런던을 오간 비행</b> <em>tour-map</em><span>비행 기록을 카메라와 비행기의 움직임으로 옮긴 영상 두 편</span><small>개인이 만든 비상업 영상이며 대한항공과 관련이 없습니다. 기장 목소리는 AI 음성입니다.</small></th>
+            <td class="kind">영상</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/tour-map/" aria-label="서울과 런던을 오간 비행 소개 페이지">소개 페이지</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/tour-map" aria-label="서울과 런던을 오간 비행 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="3d-map">
+            <td class="day">12월 29일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-map"><strong>서울<br>3D 지도</strong><img class="whole" src="images/3d-map.webp" alt="" width="1280" height="720" loading="lazy"></span></td>
+            <th scope="row"><b>서울 3D 지도</b> <em>3d-map</em><span>공공 건물 자료로 세운 서울과 세빛섬까지 가는 따릉이 경로</span><small>건물 색과 창문은 어림한 모습이며 길 안내용이 아닙니다.</small></th>
+            <td class="kind">지도</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/3d-map/about.html" aria-label="서울 3D 지도 소개 페이지">소개 페이지</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/3d-map" aria-label="서울 3D 지도 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="product-promotion">
+            <td class="day">12월 29일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-promo"><strong>Hello Clear<br>광고</strong><img class="whole" src="images/product-promotion.webp" alt="" width="1280" height="720" loading="lazy"></span></td>
+            <th scope="row"><b>Hello Clear 광고</b> <em>product-promotion</em><span>투명한 이어폰을 3D로 만든 광고 두 편</span><small>Hello Clear는 연습용 가상 제품이며 판매하지 않습니다.</small></th>
+            <td class="kind">영상</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/product-promotion/" aria-label="Hello Clear 광고 소개 페이지">소개 페이지</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/product-promotion" aria-label="Hello Clear 광고 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="emodern">
+            <td class="day">12월 24일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-emodern"><strong>영화의<br>흥행 흐름</strong><img class="e1" src="images/emodern/SAMPLE01.svg" alt="" width="400" height="600" loading="lazy"><img class="e2" src="images/emodern/SAMPLE02.svg" alt="" width="400" height="600" loading="lazy"></span></td>
+            <th scope="row"><b>영화의 흥행 흐름</b> <em>emodern</em><span>영화가 얼마나 오래 관객을 모으는지 읽는 화면</span><small>KOBIS와 TMDB를 연동한 비상업 프로젝트입니다. 공개 사이트의 영화와 수치는 모두 가상입니다.</small></th>
+            <td class="kind">데이터</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/emodern/" aria-label="영화의 흥행 흐름 사이트 열기">사이트 열기</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/emodern" aria-label="영화의 흥행 흐름 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="stock-lab">
+            <td class="day">12월 23일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-stock"><strong>여섯 종목<br>시세판</strong><i></i></span></td>
+            <th scope="row"><b>여섯 종목 시세판</b> <em>stock-lab</em><span>국내 여섯 종목을 한 화면에서 보는 시세판</span><small>2026년 12월 17일~23일 시세를 저장한 데모이며 실시간이 아닙니다. 투자 조언이 아닙니다.</small></th>
+            <td class="kind">데이터</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/stock-lab/" aria-label="여섯 종목 시세판 사이트 열기">사이트 열기</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/stock-lab" aria-label="여섯 종목 시세판 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="video-course">
+            <td class="day">12월 23일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-video"><strong>영상제작<br>12강</strong><i></i></span></td>
+            <th scope="row"><b>영상제작 12강</b> <em>video-course</em><span>스마트폰 한 대로 시작하는 유튜브·쇼츠 영상제작 12강</span><small>정책과 메뉴 이름은 2026년 11월 기준입니다. 그림과 예시 영상은 대부분 AI로 만들었습니다.</small></th>
+            <td class="kind">교안</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/video-course/" aria-label="영상제작 12강 교안 열기">교안 열기</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/video-course" aria-label="영상제작 12강 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="klaw-blog">
+            <td class="day">12월 23일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-klaw"><strong>AI·금융<br>글감 데스크</strong><i></i></span></td>
+            <th scope="row"><b>AI·금융 글감 데스크</b> <em>klaw-blog</em><span>AI와 금융 글감을 골라 초안을 시작하는 도구</span><small>글감은 2026년 12월 23일 기준입니다. 법령 검토 기능은 공개 사이트에서 작동하지 않습니다.</small></th>
+            <td class="kind">글쓰기</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/klaw-blog/" aria-label="AI·금융 글감 데스크 사이트 열기">사이트 열기</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/klaw-blog" aria-label="AI·금융 글감 데스크 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="k-skills-test">
+            <td class="day">12월 21일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-kskills"><strong>나들목<br>팝업스토어</strong><i></i></span></td>
+            <th scope="row"><b>나들목 팝업스토어</b> <em>k-skills-test</em><span>나들목 팝업스토어 소개와 가로수길 후보지 비교</span><small>일정과 장소는 확정 전입니다. 비교 자료는 2026년 12월 21일 기준이며 임대료와 건축물대장은 비어 있습니다.</small></th>
+            <td class="kind">기획</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/k-skills-test/" aria-label="나들목 팝업스토어 사이트 열기">사이트 열기</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/k-skills-test" aria-label="나들목 팝업스토어 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+          <tr id="nadeulmok">
+            <td class="day">12월 12일</td>
+            <td class="thumb" aria-hidden="true"><span class="poster p-nadeul"><strong>나들목<br>팬 구독 서비스</strong><i></i></span></td>
+            <th scope="row"><b>나들목 팬 구독 서비스</b> <em>nadeulmok</em><span>좋아하는 작가를 팔로우하고 작업실까지 찾아가는 팬 구독 서비스</span><small>네 명이 함께 만들었습니다. 작가, 가격, 수치는 시연용 예시이고 결제는 일어나지 않습니다.</small></th>
+            <td class="kind">웹 서비스</td>
+            <td class="go"><a href="https://kangjinhozzio.github.io/nadeulmok/site/index.html" aria-label="나들목 팬 구독 서비스 사이트 열기">사이트 열기</a></td>
+            <td class="repo"><a href="https://github.com/KangJinHoZzio/nadeulmok" aria-label="나들목 팬 구독 서비스 GitHub 저장소">GitHub 저장소</a></td>
+          </tr>
+        </tbody>
+      </table>
     </section>
   </main>
 
-  <footer><div class="wrap"><a href="https://github.com/KangJinHoZzio">GitHub에서 더 보기</a></div></footer>
+  <footer><div class="shell"><span>강진호</span><a href="https://github.com/KangJinHoZzio">GitHub에서 더 보기</a></div></footer>
+
+  <script src="cover-flow.js?v=3"></script>
 </body>
 </html>

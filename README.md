@@ -24,7 +24,7 @@ https://kangjinhozzio.github.io/mypage/
 
 ## 파일
 
-- `index.html`, `page.css`: 소개 페이지
+- `index.html`, `page.css`, `cover-flow.js`: 소개 페이지와 포스터 넘기기
 - `hello.html`, `style.css`, `script.js`: 처음 만든 연습 페이지
 - `images/`: 프로젝트 화면 그림. emodern 포스터는 가상 영화입니다.
 - `fonts/`: 나들목체 (SIL Open Font License 1.1, `fonts/OFL.txt`)
