@@ -16,7 +16,8 @@ h2 { font-size: 22px; letter-spacing: -.02em; }
 
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--ink); color: #fff; }
 .site-header .shell { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding-block: 14px; }
-.brand { font-size: 21px; font-weight: 700; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 700; text-decoration: none; }
+.brand img { display: block; border-radius: 50%; background: var(--park); }
 .site-header nav { display: flex; gap: 4px; }
 .site-header nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 12px; font-weight: 700; text-decoration: none; }
 .site-header nav a:hover { background: #2C3B57; }
@@ -94,7 +95,8 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (max-width: 760px) {
   .shell { width: calc(100% - 32px); }
-  .site-header .shell { padding-block: 8px; }
+  .site-header .shell { gap: 4px 8px; padding-block: 8px; }
+  .brand { gap: 8px; }
   .site-header nav a { padding: 0 10px; font-size: 15px; }
   .intro { padding: 28px 0 20px; }
   .cover-flow { --cover: 154px; --gap: calc(var(--cover) * .4); }
@@ -121,5 +123,5 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
   .repo { grid-column: 3; grid-row: 3; margin-top: 10px; }
 }
 @media (max-width: 385px) { .cover-controls { gap: 4px; } .cover-controls b { font-size: 16px; } tbody tr { grid-template-columns: 60px max-content 1fr; } .thumb .poster { width: 60px; } }
-@media (max-width: 350px) { .go, .repo { grid-column: 2 / -1; } .repo { grid-row: 4; margin-top: 0; } }
+@media (max-width: 350px) { .brand { font-size: 18px; } .brand img { width: 36px; height: 36px; } .site-header nav { gap: 0; } .site-header nav a { padding: 0 6px; } .go, .repo { grid-column: 2 / -1; } .repo { grid-row: 4; margin-top: 0; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cover, .cover[data-wrapping] { transition: none; animation: none; } }
