@@ -34,6 +34,8 @@ h1 { margin-bottom: 6px; font-size: clamp(32px, 4.4vw, 48px); line-height: 1.3; 
 .cover-stage { --step: calc((50cqw - var(--cover) * .34 - 6px - var(--gap)) / 4); position: relative; height: calc(var(--cover) * 1.5 + 64px); margin: 0; padding: 0; overflow: hidden; overflow: clip; list-style: none; perspective: 900px; touch-action: pan-y; }
 .cover { position: absolute; top: 8px; left: calc(50% - var(--cover) / 2); width: var(--cover); transform: translateX(calc(var(--side) * var(--gap) + var(--offset) * var(--step))) translateZ(calc(var(--side) * var(--side) * -110px)) rotateY(calc(var(--side) * -50deg)); transition: transform 1.2s cubic-bezier(.3, 0, .2, 1), opacity .8s, visibility .8s; }
 .cover[data-wrapping] { transition: transform 0s, opacity .8s; animation: arrive .8s; }
+/* 양옆에 네 장씩만 보이고, 맨 뒤 한 장은 숨김 */
+.cover[data-out] { opacity: 0; visibility: hidden; animation: none; }
 @keyframes arrive { from { opacity: 0; } }
 .cover a { display: block; border-radius: 12px; text-decoration: none; -webkit-box-reflect: below 4px linear-gradient(transparent 84%, rgb(255 255 255 / .3)); }
 .cover-controls { display: flex; align-items: center; justify-content: center; gap: 8px; }
@@ -56,6 +58,8 @@ button:hover { background: var(--ink); color: #fff; }
 .p-tour { --bg: var(--livery); --fg: #fff; }
 .p-map { --bg: var(--park); }
 .p-map .whole { bottom: 24cqw; }
+.p-seoul { --bg: #14293D; --fg: #FFF6E0; }
+.p-seoul .whole { bottom: 18cqw; }
 .p-nadeul { --bg: var(--logo); --pic: url("images/nadeulmok.webp"); }
 .p-promo { --bg: #CBE4E6; }
 .p-promo .whole { bottom: 24cqw; }

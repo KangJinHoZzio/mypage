@@ -24,6 +24,7 @@
       const offset = offsetOf(i, center), distance = Math.abs(offset), link = cover.firstElementChild;
       cover.toggleAttribute('data-wrapping', Math.abs(offset - offsetOf(i, before)) > half);
       cover.toggleAttribute('data-far', distance > 2);
+      cover.toggleAttribute('data-out', distance * 2 === count); // 작업이 짝수면 맨 뒤 한 장은 숨겨 좌우를 맞춤
       cover.setAttribute('aria-hidden', offset !== 0);
       cover.style.setProperty('--offset', offset);
       cover.style.setProperty('--side', Math.sign(offset));
