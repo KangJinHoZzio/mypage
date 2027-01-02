@@ -1,6 +1,6 @@
 # mypage
 
-강진호의 홈페이지 입니다. 지금까지 만든 프로젝트 열 개를 소개합니다.
+강진호의 홈페이지 입니다. 지금까지 만든 프로젝트 열한 개를 소개합니다.
 
 ## 접속 주소
 
@@ -21,6 +21,7 @@ https://kangjinhozzio.github.io/mypage/
 | [tour-map](https://kangjinhozzio.github.io/tour-map/) | 비행 기록을 따라가는 리모션 영상 | [tour-map](https://github.com/KangJinHoZzio/tour-map) |
 | [product-promotion](https://kangjinhozzio.github.io/product-promotion/) | 가상 이어폰 Hello Clear 광고 | [product-promotion](https://github.com/KangJinHoZzio/product-promotion) |
 | [seoul-film](https://kangjinhozzio.github.io/seoul-film/) | HyperFrames로 만든 56초 서울 소개 영상 | [seoul-film](https://github.com/KangJinHoZzio/seoul-film) |
+| [seoul-25](https://kangjinhozzio.github.io/seoul-25/) | 스물다섯 구를 한 시간씩 도는 서울의 하루 영상 (무단 사용 금지) | [seoul-25](https://github.com/KangJinHoZzio/seoul-25) |
 | [3d-map](https://kangjinhozzio.github.io/3d-map/about.html) | 브라우저에서 둘러보는 서울 3D 지도 | [3d-map](https://github.com/KangJinHoZzio/3d-map) |
 
 ## 파일

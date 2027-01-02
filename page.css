@@ -60,6 +60,8 @@ button:hover { background: var(--ink); color: #fff; }
 .p-map .whole { bottom: 24cqw; }
 .p-seoul { --bg: #14293D; --fg: #FFF6E0; }
 .p-seoul .whole { bottom: 18cqw; }
+.p-seoul25 { --bg: #0B1526; --fg: #F7EAD0; }
+.p-seoul25 strong { z-index: 1; }
 .p-nadeul { --bg: var(--logo); --pic: url("images/nadeulmok.webp"); }
 .p-promo { --bg: #CBE4E6; }
 .p-promo .whole { bottom: 24cqw; }
